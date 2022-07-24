@@ -39,7 +39,7 @@ RB-M300B
 >>> CoreAudio.getDeviceCount()
 5
 ```
-_Note: This is faster than `len(CoreAudio.getDevices().keys())`_
+_Note: This is faster than `len(CoreAudio.getDevices())`_
 
 4. Get valid channel numbers for the default audio output device:
 ```
